@@ -1,6 +1,3 @@
-## Product spec
-#
-
 ### Landing page
 #
 
